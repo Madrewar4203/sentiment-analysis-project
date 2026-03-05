@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/toolstyle.css')}}">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="max-width">
+            <div class="logo"><a href="#"></a>
+                <img src="{{url_for('static', filename='./images/logo.png')}}"/>
+            </div>
+            <ul class="menu">
+                <li><a href="templates/index.html" class="menu-btn">About</a></li>
+                <li><a href="#services" class="menu-btn">Service</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="home" id="home">
+        <div class="max-width">
+            <div class="container">
+                <div class="detail">
+                    <div class="first">
+                        <h4>Welcome to our tool!</h4>
+                    </div>
+                    <div class="second">
+                        <h4>Let's begin the analysis</h4>
+                    </div>
+                    <h5>Enter your text*</h5>
+                    <form name="passdata" action="." method="post">
+                    <input type="text" class="inputarea" name="name">
+                    <div class=btn>
+                        <input class="submit" type="submit" value="submit">
+            
+                    </div>
+                    
+                    </form>
+                </div>
+            </div>
+            <div class="output">
+                <div class="box">
+                          
+                </div>
+
+            </div>
+        </div>
+    </sectio>
+
+</body>
+</html>
