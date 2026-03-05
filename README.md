@@ -15,7 +15,7 @@ This project focuses on scraping comments from online platforms and performing *
 - Pandas
 - Matplotlib
 - Seaborn
-- NLP libraries (NLTK / TextBlob / Scikit-learn)
+- NLP libraries (NLTK / TextBlob / Vader)
 - Data Visualization Tools
 
 ## 📂 Project Workflow
